@@ -1,0 +1,59 @@
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: hsl(0, 50%, 90%);
+}
+/*    
+*/
+#h1{
+    font-size: 5rem;
+    font-family: "Arial Black", Gadget, sans-serif;
+    color: hsl(0, 0%, 0%);
+}
+#container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 50px;
+    padding: 30px;
+    background-color: white;
+    transition: background-color 0.5s ease;
+}
+#display{
+    font-size: 4rem;
+    font-family: monospace;
+    font-weight: 900;
+    color: hsl(0, 0%, 0%);
+    text-shadow: 2px 2px 0 hsl(0, 50%, 80%);
+    margin-bottom: 20px;
+    letter-spacing: 0.1em;
+}
+#controls button{
+    font-size: 1.5rem;
+    font-weight: bold;
+    padding: 10px 20px;
+    margin: 5px;
+    min-width: 125px;
+    border: none;
+    cursor: pointer;
+    color: hsl(0, 0%, 100%);
+}
+#startBtn{
+    background-color: hsl(120, 50%, 50%);
+}
+#stopBtn{
+    background-color: hsl(0, 50%, 50%);
+}
+#resetBtn{
+    background-color: hsl(49, 83%, 53%);
+}
+#startBtn:hover{
+    background-color: hsl(120, 50%, 60%);
+}
+#stopBtn:hover{
+    background-color: hsl(0, 50%, 60%);
+}
+#resetBtn:hover{
+    background-color: hsl(49, 83%, 63%);
+}
